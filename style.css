@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  background-color: #eef4f8;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, #0f4c5c, #0077b6);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  letter-spacing: 1.5px;
+  margin-bottom: 6px;
+}
+
+nav {
+  background-color: #082f49;
+  text-align: center;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #bae6fd;
+  text-decoration: none;
+  margin: 0 12px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #0284c7;
+  color: white;
+}
+
+.hero {
+  background-color: #e0f2fe;
+  background-image: repeating-linear-gradient(
+    -35deg,
+    transparent,
+    transparent 18px,
+    rgba(2, 132, 199, 0.08) 18px,
+    rgba(2, 132, 199, 0.08) 20px
+  );
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom: 3px solid #7dd3fc;
+}
+
+.hero h2 {
+  color: #0369a1;
+  margin-bottom: 12px;
+}
+
+.tombol {
+  display: inline-block;
+  background-color: #0284c7;
+  color: white;
+  padding: 12px 28px;
+  margin-top: 22px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.tombol:hover {
+  background-color: #0369a1;
+  transform: translateY(-3px);
+}
+
+.materi {
+  background-color: white;
+  max-width: 980px;
+  margin: 28px auto;
+  padding: 32px;
+  border-radius: 16px;
+  border-top: 5px solid #0284c7;
+  box-shadow: 0 6px 20px rgba(15, 76, 92, 0.07);
+}
+
+.materi h2 {
+  color: #0f4c5c;
+  margin-bottom: 16px;
+}
+
+.materi h3 {
+  color: #0284c7;
+  margin-bottom: 10px;
+}
+
+.materi ul {
+  padding-left: 25px;
+}
+
+.materi li {
+  margin-bottom: 8px;
+}
+
+.kartu-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.kartu {
+  background-color: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-bottom: 4px solid #0077b6;
+  padding: 22px;
+  flex: 1 1 240px;
+  border-radius: 12px;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.kartu:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 18px rgba(0, 119, 182, 0.14);
+  background-color: #e0f2fe;
+}
+
+.kartu img {
+  width: 100%;
+  max-width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 3px solid #0284c7;
+}
+
+.kartu h3 {
+  color: #0f4c5c;
+  margin-top: 12px;
+}
+
+footer {
+  background-color: #082f49;
+  color: #bae6fd;
+  text-align: center;
+  padding: 25px;
+  margin-top: 45px;
+}
